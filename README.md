@@ -52,6 +52,11 @@ Download `clipbucket.exe` from **Releases** and place it in any folder. Portable
 - `Esc` — Discard (or silently save to `General`, configurable in `config.toml`).
 
 ### 2D Paste Deck (`Ctrl+Shift+V`)
+
+<p align="center">
+  <img src="clipbucket-paste-deck.png" alt="ClipBucket 2D Paste Deck overview" width="100%" />
+</p>
+
 - Opens on the cross-bucket **`All`** tab and keeps your filter query active while switching buckets.
 - `Left` / `Right` / `Tab` / Click tab — Switch buckets.
 - `Up` / `Down` / Single-click row — Select item and preview (wrapped text, file paths, metadata badges, and scaled image thumbnails).
@@ -64,6 +69,14 @@ Download `clipbucket.exe` from **Releases** and place it in any folder. Portable
 - `Delete` / `Ctrl+Z` — Delete item / undo last deletion while the deck is open.
 - `F1` — Open the built-in offline **Quick Help** cheat sheet.
 - `Esc` / Click outside — Close overlay.
+
+### Quick Help (`F1`)
+
+Press `F1` inside the Paste Deck (or choose **Quick Help (F1)** from the system tray) to view all shortcuts and privacy notes offline without leaving your workflow:
+
+<p align="center">
+  <img src="clipbucket-help.png" alt="ClipBucket built-in Quick Help overlay" width="100%" />
+</p>
 
 ### System Tray
 - **Open Paste Deck** / **Pause / Resume** / **Pause for 5 Minutes**
