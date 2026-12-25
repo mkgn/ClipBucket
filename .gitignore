@@ -1,0 +1,28 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Spec
+ClipBucket - Architecture & AI Agent Implementation Spec.md
+
+# Runtime portable data
+*.db
+*.db-wal
+*.db-shm
+/blobs/
+config.toml
+
+# Editor & OS files
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store
+
+# Internal docs
+docs/
+
+# Local MSIX artifacts & test certificates
+*.cer
+*.pfx
+*.msix

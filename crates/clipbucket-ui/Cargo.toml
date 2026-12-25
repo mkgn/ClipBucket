@@ -1,0 +1,8 @@
+[package]
+name = "clipbucket-ui"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+clipbucket-platform.workspace = true
+clipbucket-plugin-api.workspace = true

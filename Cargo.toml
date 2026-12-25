@@ -1,0 +1,41 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/clipbucket-plugin-api",
+    "crates/clipbucket-platform",
+    "crates/clipbucket-core",
+    "crates/clipbucket-ui",
+    "crates/clipbucket-softrender",
+    "crates/clipbucket-win",
+    "crates/clipbucket",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["ClipBucket Contributors"]
+
+[workspace.dependencies]
+blake3 = "1.5"
+crossbeam-channel = "0.5"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp", "gif", "webp"] }
+regex = "1.11"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+thiserror = "2.0"
+toml = "0.8"
+
+clipbucket-plugin-api = { path = "crates/clipbucket-plugin-api" }
+clipbucket-platform = { path = "crates/clipbucket-platform" }
+clipbucket-core = { path = "crates/clipbucket-core" }
+clipbucket-ui = { path = "crates/clipbucket-ui" }
+clipbucket-softrender = { path = "crates/clipbucket-softrender" }
+clipbucket-win = { path = "crates/clipbucket-win" }
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+panic = "abort"

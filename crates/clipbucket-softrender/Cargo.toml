@@ -1,0 +1,7 @@
+[package]
+name = "clipbucket-softrender"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+clipbucket-platform.workspace = true

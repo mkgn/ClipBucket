@@ -1,0 +1,16 @@
+[package]
+name = "clipbucket"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+clipbucket-core.workspace = true
+clipbucket-platform.workspace = true
+clipbucket-plugin-api.workspace = true
+clipbucket-ui.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+clipbucket-win.workspace = true
+
+[build-dependencies]
+embed-resource = "3.0"
